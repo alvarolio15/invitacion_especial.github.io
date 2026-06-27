@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gynger & Daniel Invitacion Especial</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;500&display=swap"
+    rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: #0b0b0c;
+      color: #fff;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* HERO */
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      background:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url('https://www.todoboda.com/images/blog/2596.webp') center/cover no-repeat;
+      background-attachment: scroll;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 75px;
+      color: #e2a917;
+    }
+
+    .hero p {
+      margin-top: 15px;
+      font-size: 18px;
+      max-width: 650px;
+      color: #e5e5e5;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 14px 34px;
+      border: none;
+      border-radius: 30px;
+      background: #e2a917;
+      color: #ffffff;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.1s;
+    }
+
+    .btn:hover {
+      transform: scale(1.08);
+    }
+
+    /* SECTIONS */
+    .section {
+      padding: 90px 20px;
+      text-align: center;
+      background: #ffd6e8;
+    }
+
+    .section:nth-child(even) {
+      background: #ffb8d2;
+    }
+
+    .section h2 {
+      font-family: "Great Vibes", cursive;
+
+      font-family: 'Playfair Display', serif;
+      color: #6b4a5a;
+      font-size: 44px;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      max-width: 850px;
+      margin: auto;
+      background: #e58fb0;
+      padding: 40px;
+      border-radius: 18px;
+      border: 1px solid rgba(226, 169, 23, 0.25);
+    }
+
+    /* GRID */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+      max-width: 950px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .box {
+      background: #e58fb0;
+      padding: 22px;
+      border-radius: 14px;
+      border: 1px solid #e58fb0;
+      transition: 0.3s;
+    }
+
+    .box:hover {
+      transform: translateY(-7px);
+      border-color: #e2a917;
+    }
+
+    /* COUNTDOWN */
+    #countdown {
+      margin-top: 30px;
+    }
+
+    /* TIME BOX */
+    .time-box {
+      display: inline-block;
+      background: #e58fb0;
+      border: 1px solid #6b4a5a;
+      padding: 18px;
+      margin: 8px;
+      border-radius: 14px;
+      min-width: 90px;
+    }
+
+    .time-box h3 {
+      color: #6b4a5a;
+      font-size: 26px;
+    }
+
+    /* MAP */
+    a.map {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 30px;
+      background: #6b4a5a;
+      color: #f9f6f6;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* GALLERY */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 30px;
+      max-width: 1000px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 15px;
+      transition: 0.3s;
+      border: 1px solid rgba(226, 169, 23, 0.2);
+    }
+
+
+    .gallery {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .gallery img {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      display: block;
+    }
+
+    .memoria img {
+      width: 30%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 15px;
+      transition: 0.3s;
+      border: 1px solid rgba(226, 169, 23, 0.2);
+    }
+
+    .memoria img:hover {
+      transform: scale(1.08);
+      box-shadow: 0 10px 30px rgba(245, 211, 122, 0.3);
+    }
+
+
+
+    .gallery img:hover {
+      transform: scale(1.08);
+      box-shadow: 0 10px 30px rgba(245, 211, 122, 0.3);
+    }
+
+    /* imagenes por divisiones */
+    .momento {
+      position: relative;
+      width: 100%;
+      min-height: 100vh;
+    }
+
+    /* IMÁGENES EN ESQUINAS */
+    .momento img {
+      width: 320px;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 20px;
+      position: absolute;
+    }
+
+    /* ESQUINAS */
+    .img1 {
+      top: 60px;
+      left: 60px;
+    }
+
+    .img2 {
+      top: 60px;
+      right: 60px;
+    }
+
+    .img3 {
+      bottom: 60px;
+      left: 60px;
+    }
+
+    .img4 {
+      bottom: 60px;
+      right: 60px;
+    }
+
+    /* FRASE EN EL CENTRO */
+    .frase {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+
+      width: 50%;
+      text-align: center;
+      color: #6b4a5a;
+      font-size: 32px;
+      font-style: italic;
+    }
+
+    /* PERSONALIZAR LA FRASE */
+    .frase {
+      color: #6b4a5a;
+      font-size: 32px;
+      text-align: center;
+
+      /* brillo en contorno */
+      text-shadow:
+        0 0 5px rgba(255, 255, 255, 0.8),
+        0 0 10px rgba(255, 255, 255, 0.6),
+        0 0 20px rgba(255, 255, 255, 0.4),
+        0 0 30px rgba(255, 255, 255, 0.3);
+    }
+
+
+
+
+
+
+    /* CRONOGRAMA */
+    .timeline {
+      max-width: 800px;
+      margin: auto;
+      text-align: left;
+    }
+
+    .event {
+      background: #e58fb0;
+      padding: 20px;
+      margin: 15px 0;
+      border-left: 4px solid #6b4a5a;
+      border-radius: 10px;
+    }
+
+    .event h3 {
+      color: #6b4a5a;
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 40px;
+      text-align: center;
+      font-size: 14px;
+      color: #e0dddd;
+      background: #e58fb0;
+    }
+
+    /* Corazones */
+    .stars-overlay .star {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: #ff4d6d;
+      transform: rotate(45deg);
+      opacity: 0.7;
+      animation: floatStar 10s linear infinite;
+      box-shadow: 0 0 8px rgba(255, 77, 109, 0.6);
+    }
+
+    /* formar corazón con pseudo-elementos */
+    .stars-overlay .star::before,
+    .stars-overlay .star::after {
+      content: "";
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: #ff4d6d;
+      border-radius: 50%;
+    }
+
+    .stars-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .stars-overlay .star::before {
+      top: -3px;
+      left: 0;
+    }
+
+    .stars-overlay .star::after {
+      left: 3px;
+      top: 0;
+    }
+
+    /* animación */
+    @keyframes floatStar {
+      0% {
+        transform: translateY(100vh) rotate(45deg);
+        opacity: 0;
+      }
+
+      20% {
+        opacity: 1;
+      }
+
+      100% {
+        transform: translateY(-10vh) rotate(45deg);
+        opacity: 0;
+      }
+    }
+
+
+    @media (max-width:768px) {
+      .hero {
+        background-attachment: scroll;
+        height: auto;
+        min-height: 100vh;
+        padding: 40px 20px
+      }
+
+      .hero h1 {
+        font-size: 42px
+      }
+
+      .hero p {
+        font-size: 16px
+      }
+
+      .section {
+        padding: 50px 15px
+      }
+
+      .section h2 {
+        font-family: "Great Vibes", cursive;
+        font-size: 30px
+      }
+
+      img {
+        max-width: 100%;
+        height: auto
+      }
+
+      .gallery {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 15px
+      }
+
+      .gallery img {
+        width: 100% !important;
+        max-width: 100% !important
+      }
+
+      .grid {
+        grid-template-columns: 1fr !important
+      }
+
+      .memoria img {
+        width: 90% !important
+      }
+
+      .frase {
+        position: static !important;
+        transform: none !important;
+        width: 90% !important;
+        font-size: 22px !important;
+        margin: 20px auto
+      }
+
+      .momento {
+        display: flex !important;
+        flex-direction: column;
+        align-items: center;
+        min-height: auto !important
+      }
+
+      .momento img,
+      .img1,
+      .img2 {
+        position: static !important;
+        width: 90% !important;
+        left: auto !important;
+        right: auto !important;
+        top: auto !important
+      }
+    }
+  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  </button>
+
+  <div class="stars-overlay"></div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>Gynger & Daniel</h1>
+    <p>Dos corazones, una vida.<br>
+      ¿Nos acompañas?
+    </p>
+    <audio id="musica" loop>
+      <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <button class="btn" onclick="abrirInvitacion()">
+      Ver Invitación
+    </button>
+
+
+  </div>
+
+  <script>
+    function abrirInvitacion() {
+      document.getElementById("musica").play();
+
+      document.getElementById("info").scrollIntoView({
+        behavior: "smooth"
+      });
+    }
+  </script>
+  </div>
+  <!-- SUMO -->
+  <div id="info" class="section">
+    <h2>El destino nos puso en el mismo camino y ahora caminaremos juntos hasta el fin....</h2>
+    <div class="memoria">
+
+      <img src="foto.jpeg" alt="imagen pareja">
+
+    </div>
+
+
+  </div>
+
+
+  <!-- INFO -->
+  <div class="section" id="info">
+    <h2>Detalles del Evento</h2>
+
+    <div class="grid">
+
+      <div class="box">
+        <h3>📅 Fecha</h3>
+        <p>Domingo 05 de Julio</p>
+      </div>
+
+      <div class="box">
+        <h3>🕛 Hora</h3>
+        <p>12:00 p.m.</p>
+      </div>
+
+      <div class="box">
+        <h3>📍 Lugar</h3>
+        <p>Lamparita XV</p>
+      </div>
+
+      <div class="box">
+        <h3>🚩 Dirección</h3>
+        <p>Jr. Nemesio Raez 2877 - El Tambo</p>
+      </div>
+
+    </div>
+
+    <!-- MAPEO DEL LUGAR -->
+    <div id="countdown"></div>
+
+    <a class="map" href="https://maps.app.goo.gl/2BCiS6dgqAnVm9W27" target="_blank">
+      📍 Ver Ubicación en Google Maps
+    </a>
+  </div>
+
+  <!-- GALERÍA DE NUESTRA HISTORIA -->
+
+
+  <div class="section">
+    <div class="gallery">
+      <div class="momento">
+        <img src="disfraz gato.jpeg" class="img1">
+        <img src="pose.jpeg" class="img2">
+
+        <div class="frase">
+          Hay 3 cosas que permanecen: La fe, esperanza y el Amor; de todas ellas la mas grande es el amor
+        </div>
+
+        <img src="Rcuerdo.jpeg" class="img3">
+        <img src="mascotas.jpeg" class="img4">
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="gallery">
+      <div class="momento">
+        <img src="pipilin.jpeg" class="img1">
+        <img src="locura.jpeg" class="img2">
+
+        <div class="frase">
+          El destino nos puso en el mismo camino y ahora caminaremos juntos hasta el fin....
+        </div>
+
+        <img src="gatos generales.jpeg" class="img3">
+        <img src="michi.jpeg" class="img4">
+      </div>
+    </div>
+  </div>
+
+
+  <div class="section">
+    <h2>Uno solo puede ser vencido, pero dos pueden resistir la cuerda de 3 hilos, no se rompe facilmente</h2>
+    <div class="gallery">
+      <img src="gatos.jpeg" alt="Zeus sonriendo">
+    </div>
+  </div>
+
+  <!-- CRONOGRAMA -->
+  <div class="section">
+    <h2>Cronograma del Evento</h2>
+
+    <div class="timeline">
+
+      <div class="event">
+        <h3>🕛 12:00 pm</h3>
+        <p>Recepción de invitados</p>
+      </div>
+
+      <div class="event">
+        <h3>🕧 12:30 pm</h3>
+        <p>Inicio de ceremonia</p>
+      </div>
+
+      <div class="event">
+        <h3>🕐 1:30 pm</h3>
+        <p>Brindis y palabras especiales</p>
+      </div>
+
+      <div class="event">
+        <h3>🕑 2:00 pm</h3>
+        <p>Palpa del novio</p>
+      </div>
+
+      <div class="event">
+        <h3>🕑 2:30 pm</h3>
+        <p>Almuerzo</p>
+      </div>
+
+      <div class="event">
+        <h3>🕐 3:00 pm</h3>
+        <p>Cerveceada general de parte de los familiares y amistades hacia los novios</p>
+      </div>
+
+      <div class="event">
+        <h3>🕓 4:00 pm</h3>
+        <p>Baile general</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Nos conocimos de improviso...
+      Nos enamoramos a primera vista...
+      Desde entonces vivimos momentos unicos de la mano.
+      Por eso queremos festejar, compartir nuestra felicidad
+      contigo este momento especial
+    </h2>
+    <div class="gallery">
+      <img src="pomdan.jpeg" alt="Zeus sonriendo">
+    </div>
+  </div>
+
+  <!-- FINAL -->
+  <div class="section">
+    <div class="card">
+      <h2>Te esperamos ❤️</h2>
+      <p>Tu presencia hará de este día un recuerdo inolvidable lleno de amor y felicidad.</p>
+    </div>
+  </div>
+
+  <footer>
+    Gynger & Daniel ❤️
+  </footer>
+
+  <script>
+
+    /* COUNTDOWN */
+    const eventDate = new Date("July 5, 2026 12:00:00").getTime();
+
+    setInterval(() => {
+      const now = new Date().getTime();
+      const diff = eventDate - now;
+
+      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const s = Math.floor((diff % (1000 * 60)) / 1000);
+
+      document.getElementById("countdown").innerHTML = `
+<div class="time-box"><h3>${d}</h3><p>DÍAS</p></div>
+<div class="time-box"><h3>${h}</h3><p>HORAS</p></div>
+<div class="time-box"><h3>${m}</h3><p>MIN</p></div>
+<div class="time-box"><h3>${s}</h3><p>SEG</p></div>
+`;
+
+      if (diff < 0) {
+        document.getElementById("countdown").innerHTML =
+          "<h2 style='color:#f5d37a'>🎉 ¡Hoy es el gran día!</h2>";
+      }
+
+    }, 1000);
+
+
+
+  </script>
+
+  <script>
+    const container = document.querySelector(".stars-overlay");
+
+    for (let i = 0; i < 150; i++) {
+      const star = document.createElement("div");
+      star.classList.add("star");
+
+      // SOLO left (NO top)
+      star.style.left = Math.random() * 100 + "vw";
+
+      const size = Math.random() * 4 + 3;
+      star.style.width = size + "px";
+      star.style.height = size + "px";
+
+      star.style.animationDuration = (6 + Math.random() * 10) + "s";
+      star.style.animationDelay = Math.random() * 5 + "s";
+
+      container.appendChild(star);
+    }
+  </script>
+
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const a = document.querySelector('audio');
+      const b = [...document.querySelectorAll('button,a')].find(e => /ver invit/i.test(e.textContent));
+      if (a && b) {
+        b.addEventListener('click', () => { a.play().catch(() => { }); }, { once: true });
+      }
+    });
+  </script>
+</body>
+
+</html>
